@@ -1,6 +1,6 @@
 // Offline-Speicher: App-Dateien liegen im Cache, damit alles ohne WLAN läuft.
 // Neue Version: CACHE hochzählen.
-const CACHE = 'ton-v1';
+const CACHE = 'ton-v2';
 const ASSETS = ['./', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {

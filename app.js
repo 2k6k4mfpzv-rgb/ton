@@ -1,4 +1,4 @@
-// Ton – Soundboard fürs Eurythmie-Stück. Knöpfe mit MP3s, wie bei einem Stream Deck.
+// Ton – Soundboard für ein Schul-Theaterstück. Knöpfe mit MP3s, wie bei einem Stream Deck.
 // Alles bleibt auf diesem Gerät (IndexedDB), kein Server.
 'use strict';
 
